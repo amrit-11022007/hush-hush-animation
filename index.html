@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HUSH HUSH</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>HUSH HUSH</h1>
+        <div class="controls">
+          <span id="status" class="status">Ready — click Start Camera</span>
+          <button id="testBtn" type="button" hidden>Test HUSH</button>
+          <button id="startBtn" type="button">Start Camera</button>
+        </div>
+      </header>
+
+      <section class="stage">
+        <video id="video" playsinline muted hidden></video>
+        <canvas id="canvas"></canvas>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
